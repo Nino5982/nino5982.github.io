@@ -1,4 +1,4 @@
-async function unlock(password, vault) {
+export async function unlock(password, vault) {
   const bytes = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
   const api = crypto.subtle;
   const source = await api.importKey(

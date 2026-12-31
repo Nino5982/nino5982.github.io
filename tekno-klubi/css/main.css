@@ -1,15 +1,15 @@
 @font-face {
   font-family: Geo;
-  src: url(assets/1.ttf);
+  src: url(../assets/1.ttf);
 }
 @font-face {
   font-family: Geo;
-  src: url(assets/2.ttf);
+  src: url(../assets/2.ttf);
   font-weight: 600;
 }
 @font-face {
   font-family: Geo;
-  src: url(assets/4.ttf);
+  src: url(../assets/4.ttf);
   font-weight: 700 900;
 }
 * {
@@ -504,5 +504,49 @@ input[type="checkbox"] {
   }
   * {
     animation: none !important;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid #246cd2;
+  outline-offset: 4px;
+}
+.mission {
+  font-size: 21px;
+  letter-spacing: 0;
+  color: var(--blue);
+  margin-top: 28px;
+}
+.panel {
+  border: 1px solid #e9e7fa;
+  overflow-wrap: anywhere;
+}
+.panel > a:first-child {
+  font-weight: 600;
+  color: var(--blue);
+}
+.panel input:not([type="checkbox"]) {
+  min-height: 54px;
+}
+.panel button.answer {
+  font-weight: 600;
+}
+.panel button.answer.good {
+  opacity: 1;
+}
+.panel .item:hover {
+  border-color: var(--blue);
+}
+@media (max-width: 380px) {
+  nav {
+    gap: 10px;
+  }
+  .teacher {
+    font-size: 11px;
+  }
+  .brand {
+    font-size: 15px;
   }
 }

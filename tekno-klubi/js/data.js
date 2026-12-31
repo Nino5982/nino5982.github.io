@@ -114,7 +114,7 @@ async function readSheet() {
   const res = await fetch(url, {
     credentials: "omit",
     cache: "no-store",
-    signal: AbortSignal.timeout(8000),
+    signal: AbortSignal.timeout(12000),
   });
   const raw = await res.text();
   const data = JSON.parse(
@@ -139,3 +139,16 @@ async function readSheet() {
     throw Error("Invalid lesson data");
   return rows;
 }
+
+export async function getLessons() {
+  const status = document.querySelector("#status");
+  try {
+    const rows = await readSheet();
+    status.textContent = "გაკვეთილები · Google Sheets";
+    return rows;
+  } catch {
+    status.textContent = "გაკვეთილები · სარეზერვო ვერსია";
+    return starter;
+  }
+}
+export { starter };

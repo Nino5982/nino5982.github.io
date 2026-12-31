@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>მასწავლებელი · ტექნო კლუბი</title>
+    <link rel="icon" href="../assets/logo.png" />
+    <link rel="stylesheet" href="../css/main.css?v=2" />
+    <script type="module" src="../js/teacher.js?v=2"></script>
+    <link rel="stylesheet" href="../css/teacher.css?v=2" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="../index.html"
+        ><img src="../assets/logo.png" alt="" />ტექნო კლუბი</a
+      >
+      <nav aria-label="მოსწავლის სივრცე">
+        <a href="../index.html">მთავარი</a
+        ><a href="../index.html#lessons">გაკვეთილები</a
+        ><a href="../pages/progress.html">ჩემი პროგრესი</a>
+      </nav>
+      <a class="teacher" href="../pages/teacher.html"
+        ><svg viewBox="0 0 24 24">
+          <rect x="5" y="10" width="14" height="11" rx="3" />
+          <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" /></svg
+        >მასწავლებელი</a
+      >
+    </header>
+
+    <main id="page">
+      <section id="login" class="panel">
+        <img src="../assets/logo.png" alt="" />
+        <h1>მასწავლებლის სივრცე</h1>
+        <form>
+          <label for="password">პაროლი</label
+          ><input
+            id="password"
+            type="password"
+            required
+            autocomplete="current-password"
+          />
+          <p role="alert"></p>
+          <button class="cta">შესვლა <span>→</span></button>
+        </form>
+      </section>
+      <section id="library" hidden>
+        <div class="row">
+          <h1 tabindex="-1">ჩემი გაკვეთილები</h1>
+          <button id="logout">გასვლა</button>
+        </div>
+        <div id="catalog"></div>
+      </section>
+      <article id="guide" hidden>
+        <div class="row">
+          <button id="back">← გაკვეთილები</button
+          ><button id="print">ბეჭდვა</button><button id="lock">გასვლა</button>
+        </div>
+        <div id="content"></div>
+      </article>
+    </main>
+    <footer>
+      <a href="https://www.facebook.com/TeknoKlubi/">ტექნო კლუბი · Facebook ↗</a
+      ><small id="status"></small>
+    </footer>
+  </body>
+</html>

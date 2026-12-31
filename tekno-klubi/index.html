@@ -3,31 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>ტექნო კლუბი • ციფრული უნარები</title>
+    <title>ციფრული უნარები · ტექნო კლუბი</title>
     <link rel="icon" href="assets/logo.png" />
-    <link rel="stylesheet" href="style.css" />
-    <script defer src="js/data.js"></script>
-    <script defer src="js/guide.js"></script>
-    <script defer src="js/app.js"></script>
+    <link rel="stylesheet" href="css/main.css?v=2" />
+    <script type="module" src="js/home.js?v=2"></script>
   </head>
   <body>
     <header>
-      <a class="brand" href="#home"
+      <a class="brand" href="index.html"
         ><img src="assets/logo.png" alt="" />ტექნო კლუბი</a
       >
       <nav aria-label="მოსწავლის სივრცე">
-        <a href="#home">მთავარი</a><a href="#lessons">გაკვეთილები</a
-        ><a href="#progress">ჩემი პროგრესი</a>
+        <a class="active" aria-current="page" href="index.html">მთავარი</a
+        ><a href="index.html#lessons">გაკვეთილები</a
+        ><a href="pages/progress.html">ჩემი პროგრესი</a>
       </nav>
-      <a class="teacher" href="#teacher"
+      <a class="teacher" href="pages/teacher.html"
         ><svg viewBox="0 0 24 24">
           <rect x="5" y="10" width="14" height="11" rx="3" />
           <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" /></svg
         >მასწავლებელი</a
       >
     </header>
-    <main id="page" tabindex="-1"></main>
-    <template id="home">
+    <main id="page" tabindex="-1">
       <section class="hero">
         <div class="copy">
           <span class="tag"><i></i> მოსწავლის სივრცე</span>
@@ -36,15 +34,15 @@
             გაიცანი კომპიუტერი, ამოხსენი თავსატეხები<br class="wide" />
             და შექმენი შენი პირველი პროექტი.
           </p>
-          <a class="cta" id="start">დავიწყოთ <span>→</span></a>
+          <a class="cta" id="start" href="pages/lesson.html?id=1"
+            >დავიწყოთ <span>→</span></a
+          >
         </div>
         <div class="art" aria-hidden="true">
-          <video
-            muted
-            playsinline
-            loop
-            poster="assets/bot.webp"
-          ><source src="assets/bot.webm" type="video/webm"><source src="assets/bot.mp4" type="video/mp4"></video>
+          <video muted playsinline loop poster="assets/bot.webp">
+            <source src="assets/bot.webm" type="video/webm" />
+            <source src="assets/bot.mp4" type="video/mp4" />
+          </video>
           <b class="code">&lt;/&gt;</b><b class="star">★</b
           ><b class="plus">+</b>
           <svg viewBox="0 0 500 410">
@@ -75,7 +73,7 @@
         </div>
         <div class="cards"></div>
       </section>
-    </template>
+    </main>
     <footer>
       <a href="https://www.facebook.com/TeknoKlubi/">ტექნო კლუბი · Facebook ↗</a
       ><small id="status"></small>

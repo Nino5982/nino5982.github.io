@@ -1,0 +1,123 @@
+#login {
+  max-width: 480px;
+  margin: 6vh auto;
+  background: linear-gradient(145deg, #f0ecff, #f7fbff);
+  padding: clamp(26px, 5vw, 46px);
+}
+#login img {
+  float: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+}
+#login h1 {
+  font-size: clamp(23px, 3vw, 29px);
+  margin-bottom: 32px;
+}
+#login input {
+  margin: 8px 0;
+}
+#login .cta {
+  width: 100%;
+  justify-content: center;
+  margin-top: 16px;
+}
+[role="alert"] {
+  font-size: 14px;
+  color: #9a2747;
+}
+#library,
+#guide {
+  max-width: 890px;
+  margin: 36px auto;
+}
+.row {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.row button {
+  padding: 9px 17px;
+  font-weight: 600;
+  font-size: 14px;
+}
+h1 {
+  font-size: clamp(25px, 4vw, 38px);
+  outline: none;
+}
+.lesson-link {
+  width: 100%;
+  padding: 18px;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  text-align: left;
+  border-radius: 24px;
+  margin-top: 22px;
+}
+.lesson-link img {
+  width: 20%;
+  max-width: 142px;
+  border-radius: 16px;
+  background: #def2ff;
+  padding: 8px;
+}
+.lesson-link strong {
+  display: block;
+  font-size: clamp(16px, 2.2vw, 24px);
+}
+.lesson-link b {
+  margin-left: auto;
+  font-size: 25px;
+}
+.intro,
+.step {
+  padding: clamp(20px, 4vw, 36px);
+  border-radius: 24px;
+  margin-top: 20px;
+  break-inside: avoid;
+}
+.intro {
+  background: #eae6ff;
+}
+.step {
+  border: 1px solid var(--line);
+}
+.step h2 {
+  font-size: 21px;
+  letter-spacing: 0;
+  color: #4835b5;
+  margin-bottom: 10px;
+}
+.step input {
+  margin: 6px;
+  accent-color: var(--blue);
+}
+@media (max-width: 580px) {
+  .lesson-link {
+    gap: 10px;
+    padding: 12px;
+  }
+  .lesson-link small {
+    font-size: 11px;
+  }
+  .row button {
+    padding: 8px;
+    font-size: 12px;
+  }
+}
+@media print {
+  .row {
+    display: none;
+  }
+  .step,
+  .intro {
+    margin: 6px 0;
+    padding: 8px;
+  }
+  .step h2 {
+    font-size: 15px;
+  }
+  p {
+    font-size: 13px;
+  }
+}
