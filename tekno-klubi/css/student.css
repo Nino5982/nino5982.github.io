@@ -1,0 +1,159 @@
+.welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eae6ff;
+  padding: 4% 6%;
+  border-radius: 30px;
+}
+.welcome img {
+  width: 26%;
+  max-width: 245px;
+}
+.welcome h1 {
+  font-size: clamp(27px, 3.7vw, 46px);
+}
+.links,
+.entry {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin: 22px 0 0;
+  font-weight: 600;
+}
+.links .cta,
+.entry .cta {
+  margin: 0;
+  flex-shrink: 0;
+}
+#personal {
+  margin: 30px 0;
+  border: 1px solid var(--line);
+  padding: clamp(18px, 3vw, 36px);
+  border-radius: 25px;
+  box-shadow: 0 8px 36px #14175407;
+}
+#personal h2 {
+  font-size: clamp(20px, 2.4vw, 28px);
+}
+#personal label {
+  font-size: 15px;
+  margin-top: 15px;
+}
+.entry {
+  margin: 6px 0;
+  gap: 12px;
+}
+.entry input {
+  max-width: 400px;
+  margin: 0;
+}
+#message {
+  color: #4937b6;
+  font-size: 15px;
+  margin-top: 10px;
+}
+#records article {
+  padding: 20px;
+  margin-top: 14px;
+  background: #f6f6ff;
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+#records p {
+  margin: 9px 0;
+}
+#records strong {
+  color: #40329f;
+}
+#signout {
+  padding: 8px 18px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 18px;
+}
+.grid .cover {
+  height: 138px;
+}
+.grid .cover img {
+  height: 115px;
+}
+.grid .card {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 690px) {
+  .welcome img {
+    display: none;
+  }
+  .welcome {
+    padding: 24px;
+  }
+  .links {
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+  .entry {
+    flex-wrap: wrap;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .grid .card {
+    display: flex;
+  }
+  .grid .cover {
+    width: 30%;
+    height: auto;
+    flex-shrink: 0;
+  }
+  .cover strong {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    font-size: 11px;
+  }
+  .grid .cover img {
+    width: 86%;
+    height: auto;
+    margin-top: 16px;
+  }
+  .info {
+    padding: 16px;
+  }
+  .info h3 {
+    font-size: 16px;
+  }
+  #personal .row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+.homework {
+  margin: 40px 0;
+}
+.homework h2 {
+  margin-bottom: 20px;
+}
+details {
+  border-bottom: 1px solid var(--line);
+  padding: 16px 4px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+details p {
+  padding: 12px 20px;
+}
+#code:disabled {
+  background: #f5f5fc;
+}

@@ -7,11 +7,11 @@ export const esc = (value) =>
     .replaceAll(">", "&gt;");
 export let done = new Set();
 try {
-  done = new Set(JSON.parse(localStorage.getItem("tekno.done") || "[]"));
+  done = new Set(JSON.parse(sessionStorage.getItem("tekno.practice") || "[]"));
 } catch {}
 export function panel(content) {
   page.innerHTML =
-    '<article class="panel"><a href="../index.html#lessons">← გაკვეთილები</a>' +
+    '<article class="panel"><a href="student.html#lessons">← გაკვეთილები</a>' +
     content +
     "</article>";
   page.focus({ preventScroll: true });

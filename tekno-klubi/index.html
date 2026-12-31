@@ -5,38 +5,34 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>ციფრული უნარები · ტექნო კლუბი</title>
     <link rel="icon" href="assets/logo.png" />
-    <link rel="stylesheet" href="css/main.css?v=2" />
-    <script type="module" src="js/home.js?v=2"></script>
+    <link rel="stylesheet" href="css/main.css?v=4" />
+    <script type="module" src="js/home.js?v=4"></script>
+    <link rel="stylesheet" href="css/landing.css?v=4" />
   </head>
   <body>
     <header>
       <a class="brand" href="index.html"
         ><img src="assets/logo.png" alt="" />ტექნო კლუბი</a
       >
-      <nav aria-label="მოსწავლის სივრცე">
-        <a class="active" aria-current="page" href="index.html">მთავარი</a
-        ><a href="index.html#lessons">გაკვეთილები</a
-        ><a href="pages/progress.html">ჩემი პროგრესი</a>
+      <nav aria-label="მთავარი მენიუ">
+        <a href="#about">ჩვენ შესახებ</a><a href="#course">კურსი</a
+        ><a href="#contact">კონტაქტი</a>
       </nav>
-      <a class="teacher" href="pages/teacher.html"
-        ><svg viewBox="0 0 24 24">
-          <rect x="5" y="10" width="14" height="11" rx="3" />
-          <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" /></svg
-        >მასწავლებელი</a
-      >
+      <div class="roles">
+        <a class="teacher" href="pages/teacher.html">მასწავლებელი</a
+        ><a class="teacher primary" href="pages/student.html">მოსწავლე ↗</a>
+      </div>
     </header>
     <main id="page" tabindex="-1">
       <section class="hero">
         <div class="copy">
-          <span class="tag"><i></i> მოსწავლის სივრცე</span>
-          <h1>შენი ციფრული<br /><em>თავგადასავალი</em></h1>
+          <span class="tag"><i></i> ახალციხე · 8–10 წლის ბავშვებისთვის</span>
+          <h1>გაიცანი<br /><em>ტექნო კლუბი</em></h1>
           <p>
-            გაიცანი კომპიუტერი, ამოხსენი თავსატეხები<br class="wide" />
-            და შექმენი შენი პირველი პროექტი.
+            პირველი ნახატიდან საკუთარ პრეზენტაციამდე<br class="wide" />
+            ბავშვები კომპიუტერის გამოყენებას პრაქტიკით სწავლობენ.
           </p>
-          <a class="cta" id="start" href="pages/lesson.html?id=1"
-            >დავიწყოთ <span>→</span></a
-          >
+          <a class="cta" href="#course">გაიგე მეტი <span>↓</span></a>
         </div>
         <div class="art" aria-hidden="true">
           <video muted playsinline loop poster="assets/bot.webp">
@@ -63,15 +59,63 @@
         </div>
         <button id="motion" aria-label="ანიმაციის შეჩერება">Ⅱ</button>
       </section>
-      <section id="lessons">
-        <div class="row">
-          <h2>გაკვეთილები</h2>
-          <div class="controls">
-            <button id="prev" aria-label="წინა გაკვეთილები">←</button
-            ><button id="next" aria-label="შემდეგი გაკვეთილები">→</button>
-          </div>
+      <section id="course" class="block">
+        <h2>რას ისწავლის ბავშვი?</h2>
+        <div class="topics">
+          <article>
+            <img src="assets/pc.webp" alt="" />
+            <h3>კომპიუტერის მართვა</h3>
+            <p>
+              აკრეფს ტექსტს, შეასწორებს შეცდომას და კლავიატურისა და მაუსის
+              გამოყენებაში გაივარჯიშებს.
+            </p>
+          </article>
+          <article>
+            <img src="assets/folder.webp" alt="" />
+            <h3>ფაილების მოწესრიგება</h3>
+            <p>
+              შექმნის საქაღალდეს, შეინახავს საკუთარ ნახატს და შემდეგ
+              დამოუკიდებლად იპოვის მას.
+            </p>
+          </article>
+          <article>
+            <img src="assets/mouse.webp" alt="" />
+            <h3>ინტერნეტში ძიება</h3>
+            <p>
+              შეადარებს ორ წყაროს, ისწავლის საეჭვო შეტყობინების ამოცნობას და
+              მოამზადებს პრეზენტაციას.
+            </p>
+          </article>
         </div>
-        <div class="cards"></div>
+      </section>
+      <section id="about" class="block about">
+        <div>
+          <h2>ჩვენ შესახებ</h2>
+          <p>
+            „ტექნო კლუბი“ ახალციხეში ბავშვებისთვის შექმნილი სასწავლო სივრცეა.
+            კურსს უძღვება ნინო, Front-end მენტორი.
+          </p>
+          <p>
+            ყოველ შეხვედრაზე ბავშვები ახალ უნარს პატარა დავალებით ცდიან. პირველი
+            თვის ბოლოს თითოეული ბავშვი თავის საყვარელ ცხოველზე პრეზენტაციას
+            შექმნის და ჯგუფს წარუდგენს.
+          </p>
+        </div>
+        <ul>
+          <li>8 პრაქტიკული გაკვეთილი</li>
+          <li>კვირაში 2 შეხვედრა</li>
+          <li>თითო შეხვედრა 60 წუთი</li>
+          <li>სწავლება ქართულად</li>
+        </ul>
+      </section>
+      <section class="block contact" id="contact">
+        <div>
+          <h2>გაინტერესებს კურსი?</h2>
+          <p>ჯგუფების, განრიგისა და ფასის შესახებ მოგვწერე Facebook-ზე.</p>
+        </div>
+        <a href="https://www.facebook.com/TeknoKlubi/" class="cta"
+          >მოგვწერე <span>↗</span></a
+        >
       </section>
     </main>
     <footer>

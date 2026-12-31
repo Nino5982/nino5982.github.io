@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>მოსწავლე · ტექნო კლუბი</title>
+    <link rel="icon" href="../assets/logo.png" />
+    <link rel="stylesheet" href="../css/main.css?v=4" />
+    <script type="module" src="../js/student.js?v=4"></script>
+    <link rel="stylesheet" href="../css/student.css?v=4" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="../index.html"
+        ><img src="../assets/logo.png" alt="" />ტექნო კლუბი</a
+      >
+      <nav aria-label="ნავიგაცია">
+        <a href="../index.html">მთავარი</a
+        ><a href="student.html">მოსწავლის სივრცე</a
+        ><a href="student.html#lessons">გაკვეთილები</a>
+      </nav>
+      <a class="teacher" href="teacher.html">მასწავლებელი</a>
+    </header>
+
+    <main id="page">
+      <section class="welcome">
+        <div>
+          <span class="tag"><i></i> მოსწავლის სივრცე</span>
+          <h1>ჩემი სასწავლო სივრცე</h1>
+          <p>აირჩიე გაკვეთილი ან ნახე მასწავლებლის დავალებები და შეფასებები.</p>
+          <div class="links">
+            <a class="cta" href="#lessons">გაკვეთილები ↓</a
+            ><a href="progress.html">ჩემი პროგრესი →</a>
+          </div>
+        </div>
+        <img src="../assets/pc.webp" alt="" />
+      </section>
+      <section id="personal">
+        <div class="row">
+          <h2>ჩემი დავალებები და შეფასებები</h2>
+          <button id="signout" hidden>გასვლა</button>
+        </div>
+        <form id="access" hidden>
+          <label for="code">მოსწავლის პირადი კოდი</label>
+          <div class="entry">
+            <input
+              type="password"
+              id="code"
+              required
+              autocomplete="off"
+              spellcheck="false"
+              minlength="8"
+              maxlength="50"
+              autocapitalize="off"
+            /><button class="cta">შესვლა →</button>
+          </div>
+          <small>კოდი მასწავლებლისგან მიიღე? შეიყვანე აქ.</small>
+        </form>
+        <p id="message" role="status"></p>
+        <div id="records" hidden></div>
+      </section>
+      <section id="lessons">
+        <h2>გაკვეთილები</h2>
+        <div class="grid" aria-live="polite"></div>
+      </section>
+      <section class="homework">
+        <h2>საშინაო დავალებები</h2>
+        <div id="homework"></div>
+      </section>
+    </main>
+    <footer>
+      <a href="https://www.facebook.com/TeknoKlubi/">ტექნო კლუბი · Facebook ↗</a
+      ><small id="status"></small>
+    </footer>
+  </body>
+</html>

@@ -550,3 +550,10 @@ input[type="checkbox"] {
     font-size: 15px;
   }
 }
+@media (max-width: 480px) {
+  nav {
+    gap: 10px;
+    font-size: 11px;
+    flex-wrap: wrap;
+  }
+}

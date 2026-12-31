@@ -1,4 +1,4 @@
-import { $, esc } from "./common.js";
+import { $, esc } from "./common.js?v=4";
 import { unlock } from "./unlock.js";
 const form = $("form");
 const login = $("#login");

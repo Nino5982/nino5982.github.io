@@ -1,4 +1,4 @@
-import { $, done, esc, panel } from "./common.js";
+import { $, done, esc, panel } from "./common.js?v=4";
 import { getLessons, starter } from "./data.js";
 function lesson(row) {
   const [id, title, img, mission, explain, task, q, right, b, c, homework] =
@@ -60,7 +60,10 @@ function lesson(row) {
             if (!last) return ask(index + 1);
             done.add(id);
             try {
-              localStorage.setItem("tekno.done", JSON.stringify([...done]));
+              sessionStorage.setItem(
+                "tekno.practice",
+                JSON.stringify([...done]),
+              );
             } catch {}
             panel(
               `<h1>ყოჩაღ, გაკვეთილი დაასრულე! ★</h1><h3>სახლში სცადე</h3><p>${esc(homework)}</p><a class="cta" href="progress.html">ჩემი პროგრესი →</a>`,
