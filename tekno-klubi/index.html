@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ტექნო კლუბი • ციფრული უნარები</title>
+    <link rel="icon" href="assets/logo.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/guide.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home"
+        ><img src="assets/logo.png" alt="" />ტექნო კლუბი</a
+      >
+      <nav aria-label="მოსწავლის სივრცე">
+        <a href="#home">მთავარი</a><a href="#lessons">გაკვეთილები</a
+        ><a href="#progress">ჩემი პროგრესი</a>
+      </nav>
+      <a class="teacher" href="#teacher"
+        ><svg viewBox="0 0 24 24">
+          <rect x="5" y="10" width="14" height="11" rx="3" />
+          <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" /></svg
+        >მასწავლებელი</a
+      >
+    </header>
+    <main id="page" tabindex="-1"></main>
+    <template id="home">
+      <section class="hero">
+        <div class="copy">
+          <span class="tag"><i></i> მოსწავლის სივრცე</span>
+          <h1>შენი ციფრული<br /><em>თავგადასავალი</em></h1>
+          <p>
+            გაიცანი კომპიუტერი, ამოხსენი თავსატეხები<br class="wide" />
+            და შექმენი შენი პირველი პროექტი.
+          </p>
+          <a class="cta" id="start">დავიწყოთ <span>→</span></a>
+        </div>
+        <div class="art" aria-hidden="true">
+          <video
+            muted
+            playsinline
+            loop
+            poster="assets/bot.webp"
+          ><source src="assets/bot.webm" type="video/webm"><source src="assets/bot.mp4" type="video/mp4"></video>
+          <b class="code">&lt;/&gt;</b><b class="star">★</b
+          ><b class="plus">+</b>
+          <svg viewBox="0 0 500 410">
+            <path
+              d="M90 86Q10 86 43 167T18 256 M387 315C465 351 497 283 448 283S431 379 512 349"
+              stroke="white"
+              stroke-dasharray="6 8"
+              stroke-width="3"
+              fill="none"
+            />
+            <path
+              d="M146 50l-7-26m23 24 9-17m-35 31-22-9"
+              stroke="#ffbf23"
+              stroke-width="7"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+        <button id="motion" aria-label="ანიმაციის შეჩერება">Ⅱ</button>
+      </section>
+      <section id="lessons">
+        <div class="row">
+          <h2>გაკვეთილები</h2>
+          <div class="controls">
+            <button id="prev" aria-label="წინა გაკვეთილები">←</button
+            ><button id="next" aria-label="შემდეგი გაკვეთილები">→</button>
+          </div>
+        </div>
+        <div class="cards"></div>
+      </section>
+    </template>
+    <footer>
+      <a href="https://www.facebook.com/TeknoKlubi/">ტექნო კლუბი · Facebook ↗</a
+      ><small id="status"></small>
+    </footer>
+  </body>
+</html>
